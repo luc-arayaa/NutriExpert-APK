@@ -72,7 +72,7 @@ a travez de la vista anterior al clickear un informe del historial se puede acce
 En este apartado se pueden ingresar los parametros para emitir un calculo de deficiencias en la planta y cuales serian los nutrientes faltantes para regular el estado
 
 <img src="./.imagenes/programa_nutricional.jpg" alt="programa nutricional" width="400" />
-#### Calculo de dosis
+### Calculo de dosis
 Este es el resultado del calculo emitido en la vista anterior
 
 <img src="./.imagenes/calculo_dosis.jpg" alt="calculo dosis" width="400" />
