@@ -21,12 +21,64 @@ Desarrollamos una aplicación móvil que funciona tanto offline como online que 
 3. Mantener la trazabilidad nutricional por cada predio sin depender de conexión a internet.
 
 ## Capturas de pantalla.
-### Recuerden hacer el push a la rama examen unicamente
-Aqui van las capturas, metanlas a la carpeta .imagenes, alt es el texto que lo describe cuando ponen el mouse encima, width es el tamaño, 
 
-Abran el archivo el archivo en VS Code y apreten CTRL+SHIFT+V para ver el preview
-
+### Logo de la aplicacion
 <img src="./.imagenes/logo_delineado_pizarra.png" alt="Logo delineado en pizarra" width="400" />
+
+### Pagina de login
+<img src="./.imagenes/login.jpg" alt="pagina de login" width="400" />
+
+### Pagina de registro
+<img src="./.imagenes/registro.jpg" alt="pagina de registro" width="400" />
+
+### Pagina de predio
+esta es la pagina a la que entra una vez el login.
+
+<img src="./.imagenes/predios.jpg" alt="pagina de predios" width="400" />
+
+#### Registro de predios
+en esta pagina se pueden registrar nuevos predios, se accede a traves del boton de registrar predio de la vista anterior
+
+<img src="./.imagenes/registro_predios.jpg" alt="pagina de registro de predios" width="400" />
+
+### Ejemplo de carga
+En caso de haber falta o poca conexion aparece esta ventana de carga para indicar que se estan cargando los datos
+<img src="./.imagenes/loading_predios.jpg" alt="pagina de carga" width="400" />
+
+### Recoleccion de datos
+En esta pagina se pueden ingresar datos tanto de manera manual como a travez de un escaneo por camara, y esta la opcion de agregar una foto del estado foliar
+al momento que se recolectaron los datos.
+
+<img src="./.imagenes/recoleccion.jpg" alt="pagina de recoleccion" width="400" />
+
+### Ejemplo de scaneo
+<img src="./.imagenes/scaneo.jpg" alt="pagina de escaneo" width="400" />
+
+aqui se puede apreciar el resultado del escaneo en este caso de una foto de la galeria (tambien se puede scanear capturas de pantalla y fotos tomadas al momento)
+
+<img src="./.imagenes/resultado_scaneo.jpg" alt="resultado de scaneo" width="400" />
+
+### Historial de informes
+En esta vista se ve el historial de los informes de los datos nutricionales recolectados en la vista anterior
+
+<img src="./.imagenes/historial_informe.jpg" alt="detalles de informe" width="400" />
+
+#### Detalle informe
+a travez de la vista anterior al clickear un informe del historial se puede acceder a los detalles de dicho informe
+
+<img src="./.imagenes/detalle_informe.jpg" alt="detalles de informe" width="400" />
+
+### Programa nutricional
+En este apartado se pueden ingresar los parametros para emitir un calculo de deficiencias en la planta y cuales serian los nutrientes faltantes para regular el estado
+
+<img src="./.imagenes/programa_nutricional.jpg" alt="programa nutricional" width="400" />
+#### Calculo de dosis
+Este es el resultado del calculo emitido en la vista anterior
+
+<img src="./.imagenes/calculo_dosis.jpg" alt="calculo dosis" width="400" />
+
+### Lista de fertilizantes recomendados
+<img src="./.imagenes/base_fertilizantes.jpg" alt="base de fertilizantes" width="400" />
 
 ## Diagramas
 
