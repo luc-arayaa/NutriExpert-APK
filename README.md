@@ -51,7 +51,7 @@ al momento que se recolectaron los datos.
 
 <img src="./.imagenes/recoleccion.jpg" alt="pagina de recoleccion" width="400" />
 
-### Ejemplo de scaneo
+### Ejemplo de escaneo
 <img src="./.imagenes/scaneo.jpg" alt="pagina de escaneo" width="400" />
 
 aqui se puede apreciar el resultado del escaneo en este caso de una foto de la galeria (tambien se puede scanear capturas de pantalla y fotos tomadas al momento)
@@ -63,7 +63,7 @@ En esta vista se ve el historial de los informes de los datos nutricionales reco
 
 <img src="./.imagenes/historial_informe.jpg" alt="detalles de informe" width="400" />
 
-#### Detalle informe
+### Detalle informe
 a travez de la vista anterior al clickear un informe del historial se puede acceder a los detalles de dicho informe
 
 <img src="./.imagenes/detalle_informe.jpg" alt="detalles de informe" width="400" />
